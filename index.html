@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Maps - Gerenciador de Polígonos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Toolbar Flutuante -->
+    <div class="toolbar">
+        <h2>Ferramentas</h2>
+        <button id="btn-draw">Traçar polígono</button>
+        <button id="btn-cancel" disabled>Cancelar</button>
+        <button id="btn-save" disabled>Analisar polígono</button>
+        <button id="btn-clear">Limpar mapa</button>
+    </div>
+
+    <!-- Container do Mapa -->
+    <div id="map"></div>
+
+    <!-- Scripts da Aplicação -->
+    <!-- Ordem de carregamento importa -->
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/map.js"></script>
+    <script src="js/drawing.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

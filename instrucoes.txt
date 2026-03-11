@@ -1,0 +1,5 @@
+"api", "frontend_saf"
+acessar a pasta "api" pelo vscode, vai até o arquivo "mysql_utils.py" e coloca novamente a senha do banco de dados.
+Subir a api: uv run fastapi dev main.py
+Abrir o arquivo main.html com o live server
+http://localhost:5501
